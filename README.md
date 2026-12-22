@@ -1,6 +1,3 @@
-[README_Food.md](https://github.com/user-attachments/files/36705676/README_Food.md)
-# Foof-classifier-CNN-project-
-This project is trained on Ten classes 
 # Fast Food Image Classification
 
 ## Project Overview
