@@ -90,15 +90,6 @@ The CNN includes:
 | Loss | Sparse categorical cross-entropy |
 | Main metric | Accuracy |
 
-## Model Checkpoint
-
-The notebook configures the best model checkpoint to be saved at:
-
-```text
-/content/drive/MyDrive/CNN/best_food_modelv2.keras
-```
-
-The checkpoint monitors validation accuracy and saves only when a better validation-accuracy result is obtained.
 
 ## Training Result
 
